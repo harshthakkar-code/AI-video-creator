@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.local
+.env.automation
+*.env.*
+!.env.example
+
+# AI Video Specific (Outputs and Temp files)
+backend/output/
+backend/temp/
+frontend/output/
+*.mp4
+*.mp3
+*.wav
+*.mkv
+*.temp
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Frontend (Basic)
+# node_modules/ # Uncomment if using npm/yarn later
+# dist/
+# build/
+
+# Logs
+*.log

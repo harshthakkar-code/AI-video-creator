@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Video Generator – Turn Prompts into Reels</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>AI <span>Video</span> Generator</h1>
+            <p>Create professional AI-generated videos from a simple prompt.</p>
+        </header>
+
+        <main>
+            <div class="input-card">
+                <div class="input-group">
+                    <input type="text" id="promptInput"
+                        placeholder="Enter a topic (e.g., 'How to install PS5' or 'Benefits of Deep Meditation')"
+                        autocomplete="off">
+                    <button id="generateBtn">
+                        <span class="btn-text">Generate Video</span>
+                        <div class="spinner hidden" id="btnSpinner"></div>
+                    </button>
+                </div>
+            </div>
+
+            <div id="statusContainer" class="status-container hidden">
+                <div class="loader">
+                    <div class="inner-loader"></div>
+                </div>
+                <p id="statusText">Generating your script...</p>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+            </div>
+
+            <div id="videoContainer" class="video-container hidden">
+                <div class="player-wrapper">
+                    <video id="videoPlayer" controls>
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="actions">
+                    <a id="downloadLink" href="#" download="generated_video.mp4" class="btn-secondary">Download
+                        Video</a>
+                    <button id="resetBtn" class="btn-text-only">Create Another</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Mistral AI, Pexels & gTTS</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
